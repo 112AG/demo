@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --maroon: #651b2d;
+  --maroon-dark: #4b1220;
+  --gold: #c8a96b;
+  --gold-light: #e7d4ac;
+  --ivory: #faf7f0;
+  --charcoal: #252525;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif-display {
+    font-family: var(--font-serif), Georgia, serif;
+  }
+}
+
+.luxury-card {
+  background: #ffffff;
+  border: 1px solid rgba(200, 169, 107, 0.28);
+  box-shadow: 0 10px 30px -15px rgba(37, 37, 37, 0.12);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(200, 169, 107, 0.75) 50%,
+    transparent 100%
+  );
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
