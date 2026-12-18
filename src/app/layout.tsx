@@ -42,10 +42,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en">
-      <body
-        suppressHydrationWarning
-        className="min-h-screen flex flex-col bg-[#FAF7F0] text-[#252525] antialiased"
-      >
+      <body className="min-h-screen flex flex-col bg-[#FAF7F0] text-[#252525] antialiased">
         <Navbar user={user} businessName={profile?.business_name || "Rajpoot Lawn"} />
         <main className="flex-1">{children}</main>
         <Footer profile={profile} />
